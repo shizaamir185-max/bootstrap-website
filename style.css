@@ -1,0 +1,19 @@
+.bi bi-twitter{
+    padding: 100px;
+    margin: 0%;
+}
+.card-body{
+    padding: 50px;
+    margin-bottom: 100px;
+    width:100%;
+    gap: inherit;
+    height: 50px;
+
+
+    
+}
+.card text-center{
+    margin-left: none;
+    margin-right: auto;
+
+}
